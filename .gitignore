@@ -1,0 +1,29 @@
+# Simulation outputs
+*.out
+*.vcd
+*.vvp
+
+# Software build outputs
+systolic_array_sim
+systolic_array_test
+*.o
+
+# Vivado/Xilinx generated files
+*.jou
+*.log
+*.str
+.Xil/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
